@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>GS 피앤엘 신사업 검토 : 부동산 개발 시장 동향 보고서 (2026-05-20)</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+
+@page { size: A4 landscape; margin: 0; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  color: #2D2D2D;
+  background: #f0f2f5;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  gap: 20px;
+}
+
+@media print {
+  body { background: #fff; padding: 0; gap: 0; }
+  .page { width: 297mm; height: 210mm; overflow: hidden; page-break-after: always; }
+}
+
+@media screen {
+  .page { zoom: 1.27; }
+}
+
+/* PAGE — 화면 잘림 방지: min-height + overflow visible */
+.page {
+  width: 297mm;
+  min-height: 210mm;
+  overflow: visible;
+  page-break-after: always;
+  margin: 0 auto;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  background: #fff;
+}
+.page-inner {
+  padding: 0 15mm 9mm 15mm;
+  min-height: 210mm;
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+}
+
+/* HEADER */
+.report-header {
+  background: linear-gradient(135deg, #1B3A6B 0%, #0E2240 100%);
+  color: #fff;
+  padding: 9px 18px;
+  margin: 0 -15mm 12px -15mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3.5px solid #C9A84C;
+}
+.header-left { display: flex; align-items: center; gap: 14px; }
+.header-badge {
+  background: #C9A84C; color: #1B3A6B;
+  font-size: 7pt; font-weight: 900;
+  padding: 2px 8px; border-radius: 3px;
+  letter-spacing: 1px; display: block; margin-bottom: 4px;
+}
+.report-title {
+  font-size: 13.5pt; font-weight: 900;
+  letter-spacing: -0.5px; line-height: 1.15;
+}
+.header-divider {
+  width: 1px; height: 36px;
+  background: rgba(255,255,255,0.22); margin: 0 4px;
+}
+.header-sub { font-size: 8pt; opacity: 0.72; line-height: 1.6; }
+.header-right { text-align: right; }
+.report-week { font-size: 13pt; font-weight: 700; color: #C9A84C; line-height: 1.2; }
+.report-date { font-size: 8.5pt; opacity: 0.8; margin-top: 3px; }
+
+/* SNAPSHOT */
+.snapshot-row {
+  display: grid; grid-template-columns: repeat(4,1fr);
+  gap: 8px; margin-bottom: 11px;
+}
+.snapshot-card {
+  background: linear-gradient(155deg,#F4F7FC,#EBF0FA);
+  border-radius: 8px; padding: 9px 12px; text-align: center;
+  border-top: 3.5px solid #1B3A6B;
+}
+.snapshot-label { font-size: 7.5pt; color: #5A6880; margin-bottom: 4px; font-weight: 600; line-height: 1.3; }
+.snapshot-value { font-size: 17pt; font-weight: 900; color: #1B3A6B; line-height: 1; }
+.snapshot-unit { font-size: 10pt; font-weight: 500; }
+.snapshot-sub { font-size: 7pt; color: #888; margin-top: 3px; line-height: 1.4; }
+.snapshot-change {
+  display: inline-block; font-size: 7.5pt; font-weight: 700;
+  margin-top: 5px; padding: 2px 8px; border-radius: 10px;
+}
+.tag-up { color: #C0392B; background: #FDECEA; }
+.tag-down { color: #1A6CB0; background: #EBF3FD; }
+.tag-stable { color: #1A7A45; background: #E6F5EC; }
+.tag-hot { color: #7B2D8B; background: #F4E8FA; }
+.tag-warn { color: #B26900; background: #FFF4DE; }
+
+/* SECTION TITLES */
+.section-title {
+  font-size: 11pt; font-weight: 700; color: #1B3A6B;
+  border-left: 4px solid #C9A84C; padding-left: 9px;
+  margin-bottom: 9px; letter-spacing: -0.3px;
+}
+.section-title-sm {
+  font-size: 9.5pt; font-weight: 700; color: #1B3A6B;
+  border-left: 3px solid #C9A84C; padding-left: 7px;
+  margin-bottom: 7px;
+}
+
+/* 2-COL */
+.two-col { display: grid; grid-template-columns: 1.2fr 1fr; gap: 15px; flex: 1; min-height: 0; }
+.two-col-equal { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; flex: 1; min-height: 0; }
+.col-section { overflow: visible; display: flex; flex-direction: column; }
+
+/* NEWS */
+.news-list { display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.news-item { border-bottom: 1px solid #E4EAF4; padding-bottom: 8px; }
+.news-item:last-child { border-bottom: none; padding-bottom: 0; }
+.news-header { display: flex; align-items: baseline; gap: 6px; margin-bottom: 4px; flex-wrap: wrap; }
+.news-tag {
+  display: inline-block; background: #1B3A6B; color: #fff;
+  font-size: 7pt; font-weight: 700; padding: 2px 7px;
+  border-radius: 3px; white-space: nowrap; flex-shrink: 0;
+}
+.news-tag.hotel { background: #8B4513; }
+.news-tag.retail { background: #2E7D32; }
+.news-tag.deal { background: #6A1B9A; }
+.news-tag.office { background: #1A5276; }
+.news-tag.reit { background: #B91C1C; }
+.news-tag.policy { background: #2C3E50; }
+.news-tag.medical { background: #4A7C59; }
+.news-tag.brand { background: #AA6C39; }
+
+.news-title { font-size: 10pt; font-weight: 700; color: #1a1a2e; line-height: 1.35; }
+.news-title a { color: #1a1a2e; text-decoration: none; border-bottom: 1px dotted #AAB4CE; }
+.news-title a:hover { color: #1B3A6B; border-bottom-color: #1B3A6B; }
+.news-body { font-size: 8.5pt; color: #555; line-height: 1.65; margin-top: 3px; }
+.news-point {
+  font-size: 8.5pt; color: #9A7A28; font-weight: 600;
+  margin-top: 4px; padding: 4px 8px;
+  background: #FFF8E7; border-left: 2.5px solid #C9A84C;
+  border-radius: 0 4px 4px 0; line-height: 1.5;
+}
+
+/* DEAL CARDS */
+.deal-list { display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.deal-card {
+  background: #FAFBFD; border: 1px solid #D0DAEA;
+  border-radius: 8px; padding: 9px 12px; position: relative;
+  border-left: 3px solid #1B3A6B;
+}
+.deal-card.hotel-deal { border-left-color: #8B4513; }
+.deal-card.brand-deal { border-left-color: #AA6C39; }
+.deal-card.conv-deal { border-left-color: #4A7C59; }
+.deal-type-badge {
+  position: absolute; top: 9px; right: 10px;
+  background: #C9A84C; color: #fff;
+  font-size: 6.5pt; font-weight: 700;
+  padding: 2px 7px; border-radius: 10px;
+}
+.deal-name { font-size: 9.5pt; font-weight: 700; color: #1B3A6B; margin-bottom: 6px; padding-right: 86px; line-height: 1.35; }
+.deal-name a { color: #1B3A6B; text-decoration: none; border-bottom: 1px dotted #8aaad0; }
+.deal-name a:hover { border-bottom-color: #1B3A6B; }
+.deal-specs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+.deal-spec { display: flex; align-items: center; gap: 4px; font-size: 8pt; }
+.spec-label { color: #888; font-size: 7.5pt; }
+.spec-value { font-weight: 700; color: #333; }
+.deal-desc { font-size: 8.5pt; color: #555; line-height: 1.6; border-top: 1px dashed #E0E8F5; padding-top: 5px; }
+
+/* TERM BOX */
+.term-box {
+  background: linear-gradient(160deg,rgba(27,58,107,0.04),rgba(201,168,76,0.07));
+  border: 1.5px solid rgba(201,168,76,0.45); border-radius: 10px;
+  padding: 13px 16px; margin-bottom: 11px;
+}
+.term-word { font-size: 16pt; font-weight: 900; color: #1B3A6B; letter-spacing: -0.5px; }
+.term-eng { font-size: 9.5pt; color: #C9A84C; font-weight: 700; margin-left: 5px; }
+.term-full { font-size: 8pt; color: #999; margin-top: 2px; font-style: italic; }
+.term-def { font-size: 9.2pt; color: #444; line-height: 1.75; margin-top: 9px; }
+.term-analogy {
+  background: #fff; border-left: 3px solid #C9A84C;
+  border-radius: 0 6px 6px 0; padding: 7px 11px;
+  font-size: 8.7pt; color: #555; margin-top: 9px; line-height: 1.65;
+}
+.term-analogy strong { color: #9A7A28; }
+.term-trio {
+  display: grid; grid-template-columns: repeat(3,1fr);
+  gap: 7px; margin-top: 9px;
+}
+.trio-card {
+  background: #F4F7FC; border-radius: 6px; padding: 8px 9px; text-align: center;
+}
+.trio-label { font-size: 7pt; color: #888; margin-bottom: 3px; font-weight: 600; }
+.trio-name { font-size: 8.7pt; font-weight: 700; color: #1B3A6B; }
+.trio-val { font-size: 7.7pt; color: #C9A84C; font-weight: 700; margin-top: 2px; }
+
+/* TIMELINE */
+.timeline {
+  display: flex; flex-direction: column;
+  gap: 0; position: relative;
+  padding-left: 22px; margin-top: 4px;
+}
+.timeline::before {
+  content: ''; position: absolute; left: 8px; top: 6px; bottom: 6px;
+  width: 2px; background: linear-gradient(to bottom, #C9A84C, #B91C1C);
+}
+.tl-item {
+  position: relative; padding: 5px 0 8px 12px;
+}
+.tl-item::before {
+  content: ''; position: absolute; left: -22px; top: 8px;
+  width: 12px; height: 12px; background: #fff;
+  border: 2.5px solid #C9A84C; border-radius: 50%;
+  z-index: 1;
+}
+.tl-item.major::before { background: #C9A84C; border-color: #1B3A6B; }
+.tl-item.new::before { background: #B91C1C; border-color: #B91C1C; }
+.tl-year {
+  display: inline-block; font-size: 8.5pt; font-weight: 800;
+  color: #1B3A6B; background: #EBF0FB; padding: 1px 7px;
+  border-radius: 3px; margin-right: 6px;
+}
+.tl-item.new .tl-year { background: #B91C1C; color: #fff; }
+.tl-actor { font-size: 8.7pt; font-weight: 700; color: #1a1a2e; }
+.tl-desc { font-size: 7.8pt; color: #555; margin-top: 2px; line-height: 1.55; }
+
+/* CASE BOX */
+.case-box {
+  background: linear-gradient(160deg,#FAFBFD,#F0F5FA);
+  border: 1.5px solid #1B3A6B33;
+  border-radius: 10px; padding: 13px 15px; margin-top: 6px;
+}
+.case-title {
+  font-size: 11pt; font-weight: 800; color: #1B3A6B;
+  margin-bottom: 8px; padding-bottom: 6px;
+  border-bottom: 1.5px dashed #C9A84C;
+  display: flex; align-items: center; gap: 6px;
+}
+.case-sub { font-size: 8pt; color: #888; margin-left: auto; font-weight: 500; }
+.case-grid {
+  display: grid; grid-template-columns: repeat(4,1fr);
+  gap: 7px; margin-bottom: 9px;
+}
+.case-stat {
+  background: #fff; border: 1px solid #DDE4F0; border-radius: 5px;
+  padding: 6px 8px; text-align: center;
+}
+.case-stat-label { font-size: 6.8pt; color: #888; }
+.case-stat-value { font-size: 9.5pt; font-weight: 800; color: #1B3A6B; margin-top: 2px; }
+.case-stat-unit { font-size: 7pt; color: #C9A84C; font-weight: 700; margin-top: 1px; }
+.case-section { margin-bottom: 8px; }
+.case-section:last-child { margin-bottom: 0; }
+.case-h { font-size: 8.5pt; font-weight: 800; color: #1B3A6B; margin-bottom: 3px; }
+.case-h::before { content: '▸ '; color: #C9A84C; }
+.case-p { font-size: 8.2pt; color: #555; line-height: 1.65; }
+.case-p strong { color: #1B3A6B; }
+
+/* STRUCT GRID — 컨버전 4자 구조 */
+.struct-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 4px; }
+.struct-card {
+  background: #fff; border: 1px solid #DDE4F0;
+  border-left: 3px solid #1B3A6B; border-radius: 6px;
+  padding: 7px 10px;
+}
+.struct-role { font-size: 6.8pt; color: #C9A84C; font-weight: 900; letter-spacing: 0.5px; }
+.struct-name { font-size: 9pt; font-weight: 800; color: #1B3A6B; margin: 1px 0 3px; }
+.struct-desc { font-size: 7.6pt; color: #595959; line-height: 1.5; }
+
+/* FLOW — 붕괴 메커니즘 4단계 */
+.flow-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 6px; margin: 8px 0; }
+.flow-card {
+  background: #fff; border: 1px solid #E8C8C8;
+  border-top: 3px solid #B91C1C; border-radius: 6px;
+  padding: 8px 9px;
+}
+.flow-num {
+  font-size: 7pt; font-weight: 900; color: #fff; background: #B91C1C;
+  border-radius: 50%; width: 16px; height: 16px;
+  display: flex; align-items: center; justify-content: center;
+}
+.flow-h { font-size: 8.2pt; font-weight: 800; color: #B91C1C; margin: 4px 0 2px; }
+.flow-p { font-size: 7.4pt; color: #5f5f5f; line-height: 1.5; }
+
+/* DOMINO / SHOCK BOX */
+.eod-box {
+  background: linear-gradient(160deg,#FFF5F5,#FFE8E8);
+  border: 1.5px solid #B91C1C44; border-radius: 10px;
+  padding: 13px 15px;
+}
+.eod-title {
+  font-size: 10.5pt; font-weight: 800; color: #B91C1C;
+  margin-bottom: 8px; display: flex; align-items: center; gap: 6px;
+}
+.eod-row {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 7px; margin-bottom: 9px;
+}
+.eod-cell {
+  background: #fff; border: 1px solid #E8C8C8;
+  border-left: 3px solid #B91C1C;
+  border-radius: 5px; padding: 7px 9px;
+}
+.eod-asset { font-size: 8pt; font-weight: 800; color: #B91C1C; }
+.eod-loc { font-size: 7pt; color: #888; }
+.eod-price { font-size: 8.5pt; font-weight: 700; color: #1B3A6B; margin-top: 4px; }
+.eod-status { font-size: 7.3pt; color: #555; margin-top: 2px; line-height: 1.5; }
+
+/* TREND */
+.trend-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+.trend-card {
+  background: #F5F8FD; border-radius: 7px; padding: 9px 11px;
+  display: flex; align-items: flex-start; gap: 8px; border: 1px solid #E2EAF6;
+}
+.trend-icon { font-size: 17pt; line-height: 1.1; min-width: 26px; text-align: center; }
+.trend-sector { font-size: 8.5pt; font-weight: 700; color: #1B3A6B; margin-bottom: 3px; letter-spacing: -0.2px; }
+.trend-text { font-size: 8pt; color: #555; line-height: 1.6; }
+
+/* NEXT WEEK */
+.next-week-box {
+  background: #FFFAED; border: 1.5px solid #E8C840;
+  border-radius: 8px; padding: 9px 13px; margin-bottom: 9px;
+}
+.next-week-title { font-size: 9pt; font-weight: 700; color: #9A7A28; margin-bottom: 6px; }
+.next-week-item {
+  font-size: 8.5pt; color: #555; padding-left: 13px;
+  position: relative; line-height: 1.6; margin-bottom: 5px;
+}
+.next-week-item:last-child { margin-bottom: 0; }
+.next-week-item::before { content: '→'; position: absolute; left: 0; color: #C9A84C; font-weight: 700; }
+
+/* GS BOX */
+.gspnl-box {
+  background: linear-gradient(135deg,#1B3A6B,#243E72);
+  border-radius: 9px; padding: 13px 15px; color: #fff;
+}
+.gspnl-title { font-size: 10pt; font-weight: 700; color: #C9A84C; margin-bottom: 9px; }
+.gspnl-item {
+  font-size: 8.6pt; color: rgba(255,255,255,0.93); line-height: 1.65;
+  padding-left: 14px; position: relative; margin-bottom: 7px;
+}
+.gspnl-item:last-child { margin-bottom: 0; }
+.gspnl-item::before { content: '▸'; position: absolute; left: 0; color: #C9A84C; }
+.gspnl-item strong { color: #D4C080; }
+
+/* CONCLUSION BOX */
+.concl-box {
+  background: linear-gradient(160deg,#FFF8E7,#FBEFD0);
+  border: 1.5px solid #C9A84C; border-radius: 9px;
+  padding: 11px 14px; margin-top: 9px;
+}
+.concl-title { font-size: 8.5pt; font-weight: 800; color: #9A7A28; margin-bottom: 4px; }
+.concl-text { font-size: 8.6pt; color: #5a4a1e; line-height: 1.7; }
+.concl-text strong { color: #1B3A6B; }
+
+/* FOOTER */
+.report-footer {
+  margin-top: auto; padding-top: 7px;
+  border-top: 1px solid #DDE4F0; font-size: 7pt; color: #AAA;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.footer-page { font-weight: 700; color: #1B3A6B; opacity: 0.55; font-size: 7.5pt; }
+
+/* BONUS TERMS MINI */
+.bonus-terms-mini {
+  display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 7px;
+  margin-top: 4px;
+}
+.bonus-term-mini {
+  background: #FAFBFD; border: 1px solid #D0DAEA;
+  border-left: 3px solid #1B3A6B;
+  border-radius: 6px; padding: 8px 10px;
+}
+.bonus-term-mini .btm-word { font-size: 9pt; font-weight: 800; color: #1B3A6B; margin-bottom: 3px; }
+.bonus-term-mini .btm-word .btm-eng { font-size: 6.8pt; color: #C9A84C; font-weight: 700; margin-left: 3px; }
+.bonus-term-mini .btm-def { font-size: 7.6pt; color: #555; line-height: 1.55; }
+
+/* INSIGHT CARD */
+.insight-card {
+  background: #FAFBFD; border: 1px solid #D0DAEA;
+  border-top: 3px solid #C9A84C;
+  border-radius: 6px; padding: 8px 11px;
+  margin-bottom: 7px;
+}
+.insight-card:last-child { margin-bottom: 0; }
+.insight-h { font-size: 8.8pt; font-weight: 800; color: #1B3A6B; margin-bottom: 3px; }
+.insight-p { font-size: 7.8pt; color: #555; line-height: 1.6; }
+.insight-p strong { color: #B26900; }
+
+</style>
+</head>
+<body>
+
+<!-- =============================== PAGE 1 — 헤드라인 + 뉴스 + 딜 =============================== -->
+<div class="page">
+<div class="page-inner">
+
+  <div class="report-header">
+    <div class="header-left">
+      <div>
+        <span class="header-badge">GS P&amp;L 신사업</span>
+        <div class="report-title">GS 피앤엘 신사업 검토 : 부동산 개발 시장 동향 보고서</div>
+      </div>
+      <div class="header-divider"></div>
+      <div class="header-sub">이번 주 특집 테마<br><strong style="color:#C9A84C; font-size:9.5pt;">🏛️ 리츠, 신뢰의 시험대에 서다 — 제이알글로벌리츠 디폴트와 도심 빌딩의 컨버전 해법</strong></div>
+    </div>
+    <div class="header-right">
+      <div class="report-week">2026년 5월 3주차</div>
+      <div class="report-date">발행일 2026. 05. 20 (수) &nbsp;|&nbsp; Vol. 6</div>
+    </div>
+  </div>
+
+  <div class="snapshot-row">
+    <div class="snapshot-card">
+      <div class="snapshot-label">제이알글로벌리츠 미상환 전자단기사채</div>
+      <div class="snapshot-value">400<span class="snapshot-unit">억원</span></div>
+      <div class="snapshot-sub">국내 상장리츠 사상 첫 디폴트 · 신용등급 A-→D 추락 · 회생절차 신청</div>
+      <div class="snapshot-change tag-warn">첫 디폴트 ◆</div>
+    </div>
+    <div class="snapshot-card">
+      <div class="snapshot-label">제이알 사태 영향 소액주주</div>
+      <div class="snapshot-value">2.8<span class="snapshot-unit">만명</span></div>
+      <div class="snapshot-sub">시가총액 약 2,333억원 매매거래정지로 묶임 · 개인투자자 직격</div>
+      <div class="snapshot-change tag-up">투자자 피해 ▲</div>
+    </div>
+    <div class="snapshot-card">
+      <div class="snapshot-label">옛 파고다타워 → 'UH 서울 인사동'</div>
+      <div class="snapshot-value">15<span class="snapshot-unit">개층</span></div>
+      <div class="snapshot-sub">호텔 상층 10F + 메디컬 하층 6F · 5/15 오픈 · 시리즈 바이 메리어트</div>
+      <div class="snapshot-change tag-hot">신규 컨버전 ◆</div>
+    </div>
+    <div class="snapshot-card">
+      <div class="snapshot-label">2026 서울 CBD 오피스 공실률 전망</div>
+      <div class="snapshot-value">8~10<span class="snapshot-unit">%</span></div>
+      <div class="snapshot-sub">CBD 신규공급 약 21만㎡ · GBD는 1.7% 최저 · 거래액 전년比 -10~15%</div>
+      <div class="snapshot-change tag-down">권역 양극화 ▼</div>
+    </div>
+  </div>
+
+  <div class="two-col" style="flex:1; min-height:0;">
+
+    <!-- LEFT : NEWS -->
+    <div class="col-section">
+      <div class="section-title">📰 이번 주 주요 뉴스</div>
+      <div class="news-list">
+
+        <div class="news-item">
+          <div class="news-header">
+            <span class="news-tag reit">리츠 · 디폴트</span>
+            <div class="news-title">
+              <a href="https://www.investchosun.com/site/data/html_dir/2026/04/28/2026042880157.html" target="_blank">
+                제이알글로벌리츠, 상장리츠 첫 디폴트 — 회생절차 신청·신용등급 'D' 강등
+              </a>
+            </div>
+          </div>
+          <div class="news-body"><strong>제이알글로벌리츠</strong>가 4월 27일 만기 도래한 400억원 규모 전자단기사채 원리금을 갚지 못하고 서울회생법원에 <strong>기업회생절차</strong>를 신청. 국내 <strong>상장리츠 사상 첫 부도</strong> 사례. 신용등급은 불과 열흘여 만에 'A-'에서 'D'로 추락. 이 리츠는 벨기에 브뤼셀 '파이낸스타워' 단일 자산에 100% 투자한 해외형 리츠로, 안정적 배당으로 '국민 리츠'라 불려왔다.</div>
+          <div class="news-point">⚡ '월세처럼 안전한 배당 자산'으로 알려진 리츠도 디폴트가 난다 — 무너진 것은 빌딩 자체가 아니라 그 빌딩을 떠받친 '자금조달 구조'</div>
+        </div>
+
+        <div class="news-item">
+          <div class="news-header">
+            <span class="news-tag reit">리츠 · 시장충격</span>
+            <div class="news-title">
+              <a href="https://www.mt.co.kr/stock/2026/05/13/2026051316232992319" target="_blank">
+                상장리츠 지수 연저점 추락 — 마스턴·신한글로벌액티브리츠 '동전주'로
+              </a>
+            </div>
+          </div>
+          <div class="news-body">KRX 부동산인프라리츠지수가 제이알 쇼크로 <strong>연저점을 경신</strong>. 직전 저점이 미국-이란 충격(3/4)이었던 점을 감안하면 충격의 강도가 가늠된다. 특히 해외 자산을 담은 리츠가 동반 급락 — <strong>마스턴프리미어리츠</strong>는 5월 15일 -8.52% 하락한 999원으로 '<strong>동전주</strong>'(주가 1,000원 미만)로 추락했고 배당금도 반토막. 신한글로벌액티브리츠도 동전주 행렬에 합류.</div>
+          <div class="news-point">⚡ '한 종목의 사고'가 '섹터 전체의 신뢰 위기'로 — 해외자산·환헤지에 노출된 리츠 전반에 '신뢰 디스카운트'가 일괄 적용되는 중</div>
+        </div>
+
+        <div class="news-item">
+          <div class="news-header">
+            <span class="news-tag policy">정책 · 규제</span>
+            <div class="news-title">
+              <a href="https://www.sedaily.com/article/20038615" target="_blank">
+                정부, 합동 리츠시장 점검회의 — 국토부·금융위·금감원 제도 개선 예고
+              </a>
+            </div>
+          </div>
+          <div class="news-body">국토교통부가 김이탁 1차관 주재로 금융위원회·금융감독원·한국부동산원과 <strong>관계기관 합동 리츠시장 점검회의</strong>를 개최. 정부는 제이알 사태를 '100% 해외자산·단일자산 편중·회사채 상환부담이 겹친 예외적 사례'로 평가하면서도, <strong>투자자 보호와 위험 최소화를 위한 제도 개선 방안</strong>을 검토하기로. 국토부의 특별검사 가능성도 거론된다.</div>
+          <div class="news-point">⚡ 규제 강화의 방아쇠가 당겨졌다 — 향후 리츠의 자금조달·공시·자산관리회사(AMC) 감독 규정이 한층 촘촘해질 전망</div>
+        </div>
+
+        <div class="news-item">
+          <div class="news-header">
+            <span class="news-tag medical">호텔 · 컨버전</span>
+            <div class="news-title">
+              <a href="https://biz.heraldcorp.com/article/10620432" target="_blank">
+                '옛 파고다타워' UH 서울 인사동, 시리즈 바이 메리어트 5/15 오픈
+              </a>
+            </div>
+          </div>
+          <div class="news-body">종로의 노후 오피스 <strong>파고다타워</strong>가 '<strong>UH 서울 인사동, 시리즈 바이 메리어트</strong>'로 5월 15일 새단장 공개. 포스트자산운용이 2월 인수를 마무리했고, 호텔·메디컬 전문 오퍼레이터 <strong>UHC</strong>와 메디컬 엑셀러레이터 <strong>메디빌더</strong>가 협업. 15개 층 중 상층 10개층은 호텔, 하층 6개층은 메디컬센터로 — 노후 오피스를 '호텔+메디컬'로 용도 전환한 <strong>컨버전(Conversion)</strong> 프로젝트.</div>
+          <div class="news-point">⚡ 노후 오피스의 활로는 '컨버전' — 공실 부담을 안은 도심 빌딩이 호텔·메디컬·시니어 등 '운영형 자산'으로 갈아입는 흐름이 본격화</div>
+        </div>
+
+        <div class="news-item">
+          <div class="news-header">
+            <span class="news-tag brand">호텔 · 브랜드</span>
+            <div class="news-title">
+              <a href="https://www.hankyung.com/article/202603049597O" target="_blank">
+                더휴식, '시리즈 바이 메리어트' 국내 첫 도입 — '아늑' 4곳 글로벌 전환
+              </a>
+            </div>
+          </div>
+          <div class="news-body">종합 숙박솔루션 기업 <strong>더휴식</strong>이 메리어트 인터내셔널과 브랜드 계약을 맺고, 메리어트의 신규 미드스케일(중급) 브랜드 '<strong>시리즈 바이 메리어트</strong>'를 국내 처음으로 도입. 자체 브랜드 '아늑' 4개점(서울 구로·인천 구월·부산 해운대·경기 안양)을 순차 전환한다. 글로벌 체인과 국내 중급 호텔 시장의 <strong>첫 공식 브랜드 계약</strong>.</div>
+          <div class="news-point">⚡ 글로벌 브랜드(예약망·판매력) + 로컬 오퍼레이터(운영 효율)의 결합 — 일본에서 먼저 자리잡은 '한국 호텔 투자구조의 다음 단계'</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RIGHT : DEALS -->
+    <div class="col-section">
+      <div class="section-title">🏗️ 이번 주 주목할 딜 (Deal Watch)</div>
+      <div class="deal-list">
+
+        <div class="deal-card conv-deal">
+          <div class="deal-type-badge">컨버전</div>
+          <div class="deal-name">
+            <a href="https://www.seoul.co.kr/news/economy/2025/11/14/20251114500189" target="_blank">
+              파고다타워 '호텔+메디컬' 컨버전 — 포스트운용 인수·UHC 운영
+            </a>
+          </div>
+          <div class="deal-specs">
+            <div class="deal-spec"><span class="spec-label">대상</span><span class="spec-value">종로 파고다타워(15F)</span></div>
+            <div class="deal-spec"><span class="spec-label">매입</span><span class="spec-value">포스트자산운용</span></div>
+            <div class="deal-spec"><span class="spec-label">구성</span><span class="spec-value">호텔 10F+메디컬 6F</span></div>
+          </div>
+          <div class="deal-desc"><strong>'어반 르네상스 프로젝트' 1호</strong>. 포스트자산운용(자본·펀드) + UHC(호텔 브랜드·운영) + 메디빌더(메디컬 기획·운영) + 글로벌 건축가 스티브 장(설계)의 <strong>4자 협업</strong>. 노후 오피스를 매입→리모델링→운영형 복합자산으로 전환하는 '<strong>컨버전 디벨로핑</strong>'의 표준 사례.</div>
+        </div>
+
+        <div class="deal-card brand-deal">
+          <div class="deal-type-badge">브랜드 계약</div>
+          <div class="deal-name">
+            <a href="https://www.mt.co.kr/industry/2026/03/19/2026031913224023236" target="_blank">
+              더휴식 × 메리어트 '시리즈 바이 메리어트' — '아늑' 4개점 전환
+            </a>
+          </div>
+          <div class="deal-specs">
+            <div class="deal-spec"><span class="spec-label">대상</span><span class="spec-value">'아늑' 4개점</span></div>
+            <div class="deal-spec"><span class="spec-label">파트너</span><span class="spec-value">메리어트 인터내셔널</span></div>
+            <div class="deal-spec"><span class="spec-label">운영</span><span class="spec-value">에이치에스오퍼레이션</span></div>
+          </div>
+          <div class="deal-desc">글로벌 체인과 국내 미드스케일 시장의 첫 공식 브랜드 계약. 메리어트 멤버십 '<strong>본보이(Bonvoy)</strong>'의 글로벌 예약·회원망에 연동돼 평균 객실단가(ADR) 상승·외국인 수요 기반 확보. 스페이스플래닝이 공간 설계로 한국형 사우나를 접목.</div>
+        </div>
+
+        <div class="deal-card hotel-deal">
+          <div class="deal-type-badge">호텔 매각</div>
+          <div class="deal-name">
+            <a href="https://news.mtn.co.kr/news-detail/2026022011070375523" target="_blank">
+              서울 호텔 매각 러시 — 오라카이 대학로·보코 명동·강남 카푸치노
+            </a>
+          </div>
+          <div class="deal-specs">
+            <div class="deal-spec"><span class="spec-label">대표 매물</span><span class="spec-value">오라카이 대학로(232실)</span></div>
+            <div class="deal-spec"><span class="spec-label">배경</span><span class="spec-value">외국인 관광 1,894만명</span></div>
+          </div>
+          <div class="deal-desc">엔데믹 이후 외국인 관광객 <strong>역대 최대(1,894만명)</strong>·ADR 상승으로 호텔 자산 거래가 활발. 4성급 '오라카이 대학로 호텔'이 매각 추진, '보코 서울 명동'은 우선협상자 선정, 강남 '호텔 카푸치노'도 매물로. <strong>리테일·오피스 대비 호텔의 투자 매력</strong>이 부각되는 국면.</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="report-footer">
+    <span>자료: 인베스트조선·머니투데이·서울경제·헤럴드경제·한국경제·서울신문·머니투데이방송·서울인사이트프라퍼티(SPI) 등 &nbsp;|&nbsp; 본 보고서는 GS 피앤엘 신사업 검토 내부 참고 자료입니다. 투자 권유 목적이 아닙니다.</span>
+    <span class="footer-page">1 / 4</span>
+  </div>
+
+</div>
+</div>
+
+
+<!-- =============================== PAGE 2 — 제이알글로벌리츠 사태 =============================== -->
+<div class="page">
+<div class="page-inner">
+
+  <div class="report-header">
+    <div class="header-left">
+      <div>
+        <span class="header-badge">GS P&amp;L 신사업</span>
+        <div class="report-title">GS 피앤엘 신사업 검토 : 부동산 개발 시장 동향 보고서</div>
+      </div>
+      <div class="header-divider"></div>
+      <div class="header-sub">이번 주 특집 테마<br><strong style="color:#C9A84C; font-size:9.5pt;">🏛️ 리츠, 신뢰의 시험대에 서다 — 제이알글로벌리츠 디폴트와 도심 빌딩의 컨버전 해법</strong></div>
+    </div>
+    <div class="header-right">
+      <div class="report-week">2026년 5월 3주차</div>
+      <div class="report-date">발행일 2026. 05. 20 (수) &nbsp;|&nbsp; Vol. 6</div>
+    </div>
+  </div>
+
+  <div class="two-col-equal" style="flex:1; min-height:0;">
+
+    <!-- LEFT : 사태 타임라인 + 메커니즘 -->
+    <div class="col-section">
+
+      <div class="section-title">📉 제이알글로벌리츠 — 상장리츠 첫 디폴트의 전말</div>
+
+      <div style="font-size:8.3pt; color:#555; line-height:1.65; margin-bottom:8px;">
+        제이알글로벌리츠는 벨기에 브뤼셀의 대형 오피스 '<strong>파이낸스타워</strong>'(벨기에 연방정부 기관이 장기 임차하는 우량 자산)에 100% 투자한 해외형 상장리츠다. 안정적 배당으로 약 <strong>2만 8천 명</strong>의 개인투자자가 모인 '국민 리츠'였으나, 자산이 아닌 <strong>'자금조달 구조'</strong>가 먼저 무너지며 디폴트에 이르렀다.
+      </div>
+
+      <div class="section-title-sm">⏱ 디폴트로 가는 길 (Timeline)</div>
+      <div class="timeline">
+        <div class="tl-item major">
+          <span class="tl-year">2020</span><span class="tl-actor">벨기에 파이낸스타워 단일 자산으로 유가증권시장 상장</span>
+          <div class="tl-desc">우량 임차인(정부기관)·고배당을 앞세워 개인투자자 약 2.8만 명 유치. 자산을 유로화로 매입하고 배당은 원화로 지급하는 구조 → 환율 변동에 대비해 환헤지 계약 체결.</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">'22~'25</span><span class="tl-actor">글로벌 고금리 장기화 + 유럽 상업용 부동산 침체</span>
+          <div class="tl-desc">금리 급등과 오피스 시장 약세로 파이낸스타워의 감정평가액(자산가치)이 하락. 빌딩값 대비 빚의 비율(LTV)이 서서히 올라가기 시작.</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">'24~'25</span><span class="tl-actor">유로 환율 급등 → 환헤지 정산금 폭증</span>
+          <div class="tl-desc">자산 편입 당시 유로당 1,400원대에 묶어둔 환헤지가 1,600원대 환율을 만나며, 계약 갱신(롤오버) 때 내야 할 정산금이 눈덩이처럼 누적. 올해 5월 만기분만 최대 1,015억원 규모.</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2025</span><span class="tl-actor">LTV 약정 위반 → '캐시트랩' 발동</span>
+          <div class="tl-desc">감정가 하락으로 LTV가 대출 약정선 52.5%를 넘어 61%까지 상승. 대주단이 임대수익을 배당·운영에 못 쓰게 묶는 '캐시트랩' 조항을 발동 → 배당 재원과 환정산금 지급 여력이 동시에 잠김.</div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">'26.01</span><span class="tl-actor">1,200억원 유상증자 추진 → 무산</span>
+          <div class="tl-desc">자금 수혈을 위해 신주 발행을 시도했으나, 벨기에 현지 감정평가법인과 자산가치를 두고 이견이 생기며 평가 결과가 지연 → 증자 무산.</div>
+        </div>
+        <div class="tl-item new">
+          <span class="tl-year">'26.04.27</span><span class="tl-actor">400억 전단채 미상환 → 회생절차 신청 (첫 디폴트)</span>
+          <div class="tl-desc">만기 전자단기사채를 끝내 상환하지 못하고 서울회생법원에 회생절차 개시 신청. 신용등급은 'A-'에서 'D'로 추락, 자산운용을 맡았던 제이알투자운용 대표는 사임.</div>
+        </div>
+      </div>
+
+      <div class="eod-box" style="margin-top:10px;">
+        <div class="eod-title" style="font-size:9.5pt;">🔧 '디폴트'는 어떻게 만들어졌나 — 붕괴 4단계</div>
+        <div class="flow-grid">
+          <div class="flow-card">
+            <div class="flow-num">1</div>
+            <div class="flow-h">자산가치 하락</div>
+            <div class="flow-p">고금리·유럽 오피스 침체로 파이낸스타워 감정가 하락</div>
+          </div>
+          <div class="flow-card">
+            <div class="flow-num">2</div>
+            <div class="flow-h">LTV 약정 위반</div>
+            <div class="flow-p">빚 비율이 약정선 52.5%→61%로 초과 → 캐시트랩 발동</div>
+          </div>
+          <div class="flow-card">
+            <div class="flow-num">3</div>
+            <div class="flow-h">현금경색 + 환정산금</div>
+            <div class="flow-p">임대수익이 묶인 채 유로 급등으로 환정산금만 폭증</div>
+          </div>
+          <div class="flow-card">
+            <div class="flow-num">4</div>
+            <div class="flow-h">차환 실패 → 디폴트</div>
+            <div class="flow-p">증자·채권 발행 모두 막혀 만기 채무 상환 불능</div>
+          </div>
+        </div>
+        <div style="font-size:7.8pt; color:#7a3030; line-height:1.6; padding-top:5px; border-top:1px dashed #B91C1C44;">
+          <strong style="color:#B91C1C;">핵심:</strong> 파이낸스타워라는 빌딩 자체가 사라진 게 아니다. <strong>빌딩값은 그대로인데, 그 빌딩을 떠받치던 '금융 구조'(환헤지·LTV 약정·만기 짧은 채권)가 먼저 무너졌다.</strong> 부동산 리스크는 '자산'이 아니라 '구조'에서 터진다는 것을 보여준 사례.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT : 시장 충격 + 향후 전망 -->
+    <div class="col-section">
+
+      <div class="section-title">💥 시장 충격과 향후 전망</div>
+
+      <div class="case-box" style="margin-top:0;">
+        <div class="case-title" style="font-size:10pt;">📊 숫자로 보는 제이알 사태</div>
+        <div class="case-grid">
+          <div class="case-stat">
+            <div class="case-stat-label">신용등급</div>
+            <div class="case-stat-value">A- → D</div>
+            <div class="case-stat-unit">약 10일 만</div>
+          </div>
+          <div class="case-stat">
+            <div class="case-stat-label">묶인 시가총액</div>
+            <div class="case-stat-value">2,333</div>
+            <div class="case-stat-unit">억원</div>
+          </div>
+          <div class="case-stat">
+            <div class="case-stat-label">영향 소액주주</div>
+            <div class="case-stat-value">2.8</div>
+            <div class="case-stat-unit">만 명</div>
+          </div>
+          <div class="case-stat">
+            <div class="case-stat-label">만기 도래 채무</div>
+            <div class="case-stat-value">1,000</div>
+            <div class="case-stat-unit">억원+ (전단채·공모채)</div>
+          </div>
+        </div>
+        <div class="case-p" style="font-size:8pt;">상장리츠가 회생절차에 들어가면 <strong>매매거래가 정지</strong>된다. 즉 개인투자자는 주식을 팔아 자금을 빼낼 수도 없이 묶이게 된다. 이번 사태의 충격이 '기관'이 아니라 상장리츠의 핵심 투자층인 '<strong>개인투자자</strong>'에게 집중된 이유다.</div>
+      </div>
+
+      <div class="eod-box" style="margin-top:10px;">
+        <div class="eod-title" style="font-size:9.5pt;">📉 '신뢰 디스카운트'의 확산</div>
+        <div class="eod-row">
+          <div class="eod-cell">
+            <div class="eod-asset">마스턴프리미어리츠</div>
+            <div class="eod-loc">해외 자산 편입 리츠</div>
+            <div class="eod-price">동전주 추락 (999원)</div>
+            <div class="eod-status">5/15 -8.52% · 배당금도 반토막</div>
+          </div>
+          <div class="eod-cell">
+            <div class="eod-asset">신한글로벌액티브리츠</div>
+            <div class="eod-loc">해외 자산 편입 리츠</div>
+            <div class="eod-price">동전주 합류</div>
+            <div class="eod-status">해외·환헤지 노출 리츠 동반 약세</div>
+          </div>
+          <div class="eod-cell">
+            <div class="eod-asset">KRX 부동산인프라리츠지수</div>
+            <div class="eod-loc">상장리츠 대표 지수</div>
+            <div class="eod-price">연저점 경신</div>
+            <div class="eod-status">올해 상승분 전부 반납</div>
+          </div>
+          <div class="eod-cell">
+            <div class="eod-asset">국내 자산 리츠</div>
+            <div class="eod-loc">오피스·리테일 등</div>
+            <div class="eod-price">동반 약세</div>
+            <div class="eod-status">섹터 전반에 투자심리 위축 전이</div>
+          </div>
+        </div>
+        <div style="font-size:7.8pt; color:#7a3030; line-height:1.6; padding-top:5px; border-top:1px dashed #B91C1C44;">
+          <strong style="color:#B91C1C;">패턴:</strong> 시장은 제이알과 비슷한 위험(해외자산·환헤지·짧은 만기구조)을 가진 리츠에 일제히 <strong>'신뢰 디스카운트'</strong>를 매겼다. 한 종목의 사고가 섹터 전체의 가격을 끌어내리는 전형적인 신뢰 위기.
+        </div>
+      </div>
+
+      <div class="section-title-sm" style="margin-top:11px;">🔭 향후 전망 — 세 가지 관전 포인트</div>
+      <div class="insight-card">
+        <div class="insight-h">① 정부 대응 — '예외적 사례'로 선 긋되, 규제는 강화</div>
+        <div class="insight-p">정부는 제이알을 '<strong>100% 해외·단일자산 편중</strong>'의 예외 사례로 규정해 시장 전반의 시스템 리스크와 분리. 다만 합동 점검회의를 통해 자금조달·공시·AMC 감독 규정 개선을 예고 — 규제 정비가 본격화될 전망.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-h">② 회생 절차 — 자산은 우량, 회수는 장기전</div>
+        <div class="insight-p">파이낸스타워 자체는 우량 임차인을 둔 정상 자산이라 <strong>회생계획안·자산 매각</strong>을 통한 채무 정리가 시도될 것. 그러나 거래정지로 개인투자자 자금은 상당 기간 묶이는 것이 불가피.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-h">③ 시장 교훈 — 안전성은 '자산'이 아닌 '구조'에서 갈린다</div>
+        <div class="insight-p">앞으로 리츠 평가의 무게추는 <strong>자금조달 만기구조·환리스크 관리·약정(covenant) 조건</strong>으로 이동. 투자자·운용사 모두 '빌딩이 좋은가'를 넘어 '구조가 버티는가'를 먼저 보게 된다.</div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="report-footer">
+    <span>자료: 인베스트조선·머니투데이·서울경제·아시아경제·시사저널e·이데일리·딜사이트·서울인사이트프라퍼티(SPI) 등 &nbsp;|&nbsp; 본 보고서는 GS 피앤엘 신사업 검토 내부 참고 자료입니다.</span>
+    <span class="footer-page">2 / 4</span>
+  </div>
+
+</div>
+</div>
+
+
+<!-- =============================== PAGE 3 — UH 서울 인사동 컨버전 + UHC + 시리즈 바이 메리어트 =============================== -->
+<div class="page">
+<div class="page-inner">
+
+  <div class="report-header">
+    <div class="header-left">
+      <div>
+        <span class="header-badge">GS P&amp;L 신사업</span>
+        <div class="report-title">GS 피앤엘 신사업 검토 : 부동산 개발 시장 동향 보고서</div>
+      </div>
+      <div class="header-divider"></div>
+      <div class="header-sub">이번 주 특집 테마<br><strong style="color:#C9A84C; font-size:9.5pt;">🏛️ 리츠, 신뢰의 시험대에 서다 — 제이알글로벌리츠 디폴트와 도심 빌딩의 컨버전 해법</strong></div>
+    </div>
+    <div class="header-right">
+      <div class="report-week">2026년 5월 3주차</div>
+      <div class="report-date">발행일 2026. 05. 20 (수) &nbsp;|&nbsp; Vol. 6</div>
+    </div>
+  </div>
+
+  <div class="two-col-equal" style="flex:1; min-height:0;">
+
+    <!-- LEFT : UH 서울 인사동 컨버전 케이스 -->
+    <div class="col-section">
+
+      <div class="section-title">🏨 UH 서울 인사동 — 노후 오피스의 '컨버전' 해법</div>
+
+      <div class="case-box" style="margin-top:0;">
+        <div class="case-title">
+          📌 UH 서울 인사동, 시리즈 바이 메리어트 <span class="case-sub">옛 파고다타워 · 2026.5.15 오픈</span>
+        </div>
+
+        <div class="case-grid">
+          <div class="case-stat">
+            <div class="case-stat-label">건물 규모</div>
+            <div class="case-stat-value">15</div>
+            <div class="case-stat-unit">개 층</div>
+          </div>
+          <div class="case-stat">
+            <div class="case-stat-label">호텔 (상층부)</div>
+            <div class="case-stat-value">10</div>
+            <div class="case-stat-unit">개 층</div>
+          </div>
+          <div class="case-stat">
+            <div class="case-stat-label">메디컬 (하층부)</div>
+            <div class="case-stat-value">6</div>
+            <div class="case-stat-unit">개 층</div>
+          </div>
+          <div class="case-stat">
+            <div class="case-stat-label">인수 완료</div>
+            <div class="case-stat-value">'26.2</div>
+            <div class="case-stat-unit">포스트운용</div>
+          </div>
+        </div>
+
+        <div class="case-section">
+          <div class="case-h">프로젝트 개요 — '어반 르네상스 프로젝트' 1호</div>
+          <div class="case-p">종로의 노후 오피스 파고다타워를 매입해 '<strong>호텔+메디컬 복합자산</strong>'으로 용도 전환한 컨버전 프로젝트. 신축이 아니라 <strong>기존 건물을 사들여 리모델링</strong>하는 방식으로, 상층 10개층은 글로벌 브랜드 호텔, 하층 6개층은 의료·클리닉 시설로 채웠다.</div>
+        </div>
+
+        <div class="case-section">
+          <div class="case-h">참여 주체 — 자본·호텔·의료·설계의 4자 컨소시엄</div>
+          <div class="struct-grid">
+            <div class="struct-card">
+              <div class="struct-role">CAPITAL · 자본</div>
+              <div class="struct-name">포스트자산운용</div>
+              <div class="struct-desc">부동산·대체투자 전문 운용사. 프로젝트 자본 조달과 펀드 운용 담당.</div>
+            </div>
+            <div class="struct-card">
+              <div class="struct-role">HOTEL · 호텔 운영</div>
+              <div class="struct-name">UHC (유에이치씨)</div>
+              <div class="struct-desc">호텔 브랜드 매니지먼트 기업. 브랜드 기획·객실 예약·운영 전반.</div>
+            </div>
+            <div class="struct-card">
+              <div class="struct-role">MEDICAL · 의료 운영</div>
+              <div class="struct-name">메디빌더</div>
+              <div class="struct-desc">병원경영지원회사(MSO). 메디컬·클리닉 시설 기획·운영.</div>
+            </div>
+            <div class="struct-card">
+              <div class="struct-role">DESIGN · 설계</div>
+              <div class="struct-name">건축가 스티브 장</div>
+              <div class="struct-desc">글로벌 건축가. 컨버전 리모델링 설계·공간 디자인.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-section">
+          <div class="case-h">입지 — 도심 관광 + 의료관광의 교차점</div>
+          <div class="case-p">광화문·경복궁·청계천과 인접하고 1~3호선 지하철역 4개가 도보권. <strong>외국인 관광 수요와 의료관광(K-메디컬) 수요</strong>를 한 건물에서 동시에 흡수할 수 있는 자리.</div>
+        </div>
+      </div>
+
+      <div class="section-title-sm" style="margin-top:10px;">🎯 GS P&amp;L이 주목할 벤치마킹 포인트</div>
+      <div class="insight-card">
+        <div class="insight-h">① '컨버전 디벨로핑' — 신축보다 빠르고 싸다</div>
+        <div class="insight-p">신축 PF가 아닌 <strong>노후 자산 매입 → 용도 전환</strong>. 토지 인허가·착공 리스크가 작고 공기·자본 부담이 낮다. 공실 부담을 안은 도심 오피스를 저가에 사들일수록 진입 매력 상승.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-h">② '호텔+메디컬' 수직 복합 — 수익원 이원화</div>
+        <div class="insight-p">한 건물 안에서 상층(숙박)·하층(의료)으로 <strong>용도와 동선을 분리</strong>. 경기 변동에 따라 두 수익원이 서로 다른 사이클을 그려 자산 전체의 변동성을 낮춘다.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-h">③ 글로벌 브랜드 + 명확한 운영 분업</div>
+        <div class="insight-p">단독 호텔이 아니라 '<strong>시리즈 바이 메리어트</strong>' 플래그를 달아 예약망·신뢰도 확보. 자본·호텔운영·의료운영·설계 주체가 명확히 분업해 각자 전문성에 집중.</div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT : UHC + 시리즈 바이 메리어트 -->
+    <div class="col-section">
+
+      <div class="section-title">🔑 호텔 운영 생태계 — UHC &amp; 시리즈 바이 메리어트</div>
+
+      <div class="case-box" style="margin-top:0;">
+        <div class="case-title" style="font-size:10pt;">🏢 UHC (유에이치씨) — '도시 플랫폼'을 표방하는 호텔 운영사</div>
+        <div class="case-section">
+          <div class="case-h">정체성</div>
+          <div class="case-p">호텔 <strong>브랜드 매니지먼트 기업</strong>. 'UH SUITE' 등 자체 운영 브랜드를 보유하며, 호텔을 단순 숙박시설이 아닌 <strong>도심 거점·라이프스타일 허브('도시 플랫폼')</strong>로 포지셔닝한다.</div>
+        </div>
+        <div class="case-section">
+          <div class="case-h">시장 내 포지션</div>
+          <div class="case-p">글로벌 브랜드(메리어트 등)와 로컬 운영을 잇는 <strong>'운영(operation) 파트너'</strong>. 부동산 운용사·디벨로퍼는 자본과 자산은 있어도 호텔을 굴릴 운영 역량이 없는데, UHC가 바로 그 빈자리를 메운다.</div>
+        </div>
+        <div class="case-section">
+          <div class="case-h">전개 행보</div>
+          <div class="case-p">'어반 르네상스 프로젝트'로 파고다타워(1호)를 호텔+메디컬로 전환. <strong>넥스트는 '충무로'</strong> — 백병원 인근 <strong>메디컬 레지던스</strong>를 다음 프로젝트로 검토하며 니치(틈새) 섹터로 확장 중.</div>
+        </div>
+      </div>
+
+      <div class="case-box" style="margin-top:9px;">
+        <div class="case-title" style="font-size:10pt;">🌐 시리즈 바이 메리어트 (Series by Marriott)</div>
+        <div class="case-section">
+          <div class="case-h">개념</div>
+          <div class="case-p">메리어트 인터내셔널이 새로 선보인 <strong>미드스케일(중급) 전략 브랜드</strong>. 경쟁력 있는 <strong>'지역 호텔 운영사'와 협업</strong>해, 글로벌 체인의 시스템(예약·회원·표준)과 로컬 운영사의 현장 효율을 결합하는 구조다.</div>
+        </div>
+        <div class="case-section">
+          <div class="case-h">작동 방식</div>
+          <div class="case-p">독립·로컬 호텔이 메리어트 멤버십 '<strong>본보이</strong>'에 편입돼 글로벌 예약망에 올라탄다. 결과적으로 평균 객실단가(ADR) 상승, 외국인 수요 확보, 안정적 수요 기반이라는 효과를 노린다.</div>
+        </div>
+        <div class="case-section">
+          <div class="case-h">국내 행보 — 두 갈래로 동시 진입</div>
+          <div class="case-p"><strong>① UH 서울 인사동</strong> — 컨버전 프로젝트에 첫 플래그. <strong>② 더휴식</strong> — 자체 브랜드 '아늑' 4개점을 순차 전환(국내 첫 공식 브랜드 계약). 일본의 'KKR–메리어트' 협업처럼, <strong>'글로벌 브랜드 + 로컬 오퍼레이터'</strong> 결합 모델이 한국에 본격 상륙했다.</div>
+        </div>
+      </div>
+
+      <div class="insight-card" style="margin-top:9px;">
+        <div class="insight-h">💡 왜 지금 '컨버전'과 '브랜드 결합'인가</div>
+        <div class="insight-p">CBD 오피스 공실 상승·노후 자산 증가·신축 PF 경색이 겹치며, <strong>'사서 바꾸는' 컨버전이 '새로 짓는' 신축보다 빠르고 저렴</strong>해졌다. 동시에 호텔은 글로벌 브랜드를 빌려 예약·신뢰를 확보하는 것이 정석이 됐다. 자산 전환(컨버전)과 운영 전략(브랜드 결합)이 한 흐름으로 묶인 셈.</div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="report-footer">
+    <span>자료: 헤럴드경제·서울신문·전자신문·머니투데이·한국경제·포브스코리아·숙박매거진·서울인사이트프라퍼티(SPI) 등 &nbsp;|&nbsp; 본 보고서는 GS 피앤엘 신사업 검토 내부 참고 자료입니다.</span>
+    <span class="footer-page">3 / 4</span>
+  </div>
+
+</div>
+</div>
+
+
+<!-- =============================== PAGE 4 — 용어 + 트렌드 + 다음주 + GS 시사점 =============================== -->
+<div class="page">
+<div class="page-inner">
+
+  <div class="report-header">
+    <div class="header-left">
+      <div>
+        <span class="header-badge">GS P&amp;L 신사업</span>
+        <div class="report-title">GS 피앤엘 신사업 검토 : 부동산 개발 시장 동향 보고서</div>
+      </div>
+      <div class="header-divider"></div>
+      <div class="header-sub">이번 주 특집 테마<br><strong style="color:#C9A84C; font-size:9.5pt;">🏛️ 리츠, 신뢰의 시험대에 서다 — 제이알글로벌리츠 디폴트와 도심 빌딩의 컨버전 해법</strong></div>
+    </div>
+    <div class="header-right">
+      <div class="report-week">2026년 5월 3주차</div>
+      <div class="report-date">발행일 2026. 05. 20 (수) &nbsp;|&nbsp; Vol. 6</div>
+    </div>
+  </div>
+
+  <div class="two-col-equal" style="flex:1; min-height:0;">
+
+    <!-- LEFT : 용어 + 트렌드 -->
+    <div class="col-section">
+
+      <div class="section-title">📖 이번 주 부동산 개발 용어</div>
+
+      <div class="term-box">
+        <div>
+          <span class="term-word">캐시트랩</span>
+          <span class="term-eng">Cash Trap — 현금 유보(배당 제한) 조항</span>
+        </div>
+        <div class="term-full">대출 약정을 위반하면 차주가 번 현금을 '계좌에 묶어두는' 안전장치</div>
+        <div class="term-def">
+          부동산 대출 계약에는 <strong>LTV·DSCR 같은 재무 약정(covenant)</strong>이 붙습니다. 자산가치가 떨어져 LTV가 약정선을 넘어서면, 대주(돈을 빌려준 쪽)는 차주(리츠 등)가 벌어들인 임대수익을 마음대로 쓰지 못하게 막습니다. 그 현금은 배당이나 신규 투자에 쓰지 못하고 <strong>대출 상환·담보 보강용으로 계좌에 갇힙니다(trap)</strong>. 제이알글로벌리츠는 파이낸스타워의 LTV가 52.5%→61%로 치솟으며 캐시트랩이 발동, <strong>배당 재원과 환정산금 지급 여력이 동시에 묶이며</strong> 유동성 위기에 빠졌습니다.
+        </div>
+        <div class="term-analogy">
+          <strong>💡 비유:</strong> 마이너스 통장 한도를 넘긴 상황과 비슷합니다. 평소엔 통장 잔고를 자유롭게 쓰지만, 담보가치가 떨어지면 은행이 "<strong>이제 들어오는 돈은 일단 빚 갚는 데만 써라</strong>"라며 계좌를 잠가버리죠. 회사는 임대수익이 들어오는 '흑자'인데도 그 돈을 못 쓰는 '<strong>흑자 속 자금경색</strong>'에 빠지게 됩니다.
+        </div>
+        <div class="term-trio">
+          <div class="trio-card">
+            <div class="trio-label">발동 트리거</div>
+            <div class="trio-name">LTV 약정 초과</div>
+            <div class="trio-val">52.5% → 61%</div>
+          </div>
+          <div class="trio-card">
+            <div class="trio-label">묶이는 것</div>
+            <div class="trio-name">임대수익·배당재원</div>
+            <div class="trio-val">계좌에 락(lock)</div>
+          </div>
+          <div class="trio-card">
+            <div class="trio-label">결말</div>
+            <div class="trio-name">차환 실패 → 디폴트</div>
+            <div class="trio-val">흑자 속 자금경색</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-title-sm">📚 함께 알아두면 좋은 보너스 용어</div>
+      <div class="bonus-terms-mini">
+        <div class="bonus-term-mini">
+          <div class="btm-word">환헤지 &amp; 환정산금 <span class="btm-eng">FX Hedge</span></div>
+          <div class="btm-def">해외자산 리츠가 환율 변동을 막으려 맺는 계약. 환율이 예상과 반대로 가면 계약 갱신(롤오버) 때 <strong>정산금을 토해내야</strong> 함. 제이알은 유로 급등으로 정산금이 연 1,000억원대로 폭증.</div>
+        </div>
+        <div class="bonus-term-mini">
+          <div class="btm-word">디폴트 vs 회생절차 <span class="btm-eng">Default</span></div>
+          <div class="btm-def">디폴트(채무불이행)는 약속한 원리금을 못 갚은 '<strong>사건</strong>', 회생절차는 법원 관리 아래 빚을 조정해 살리는 '<strong>절차</strong>'. 상장리츠가 회생에 들어가면 매매거래정지 → 개인 자금이 묶임.</div>
+        </div>
+        <div class="bonus-term-mini">
+          <div class="btm-word">HMA vs 마스터리스 <span class="btm-eng">위탁운영</span></div>
+          <div class="btm-def">HMA(위탁운영계약)는 소유주가 운영사에 <strong>운영만 맡기고 손익은 소유주</strong>가 가짐(UHC형). 마스터리스는 운영사가 건물을 통째 임차해 <strong>고정임대료를 내고 손익을 책임</strong>짐.</div>
+        </div>
+      </div>
+
+      <div class="section-title" style="margin-top:12px;">📊 시장 흐름 한눈에 보기</div>
+      <div class="trend-grid">
+        <div class="trend-card">
+          <div class="trend-icon">🏛️</div>
+          <div>
+            <div class="trend-sector">리츠 / 신뢰의 위기</div>
+            <div class="trend-text">제이알 디폴트로 리츠지수 연저점. 해외·환헤지 노출 리츠에 디스카운트.</div>
+          </div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-icon">🏨</div>
+          <div>
+            <div class="trend-sector">호텔 / 컨버전·브랜드화</div>
+            <div class="trend-text">노후 오피스→호텔 전환 본격화. '시리즈 바이 메리어트' 국내 상륙.</div>
+          </div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-icon">🏥</div>
+          <div>
+            <div class="trend-sector">메디컬 / 니치 섹터 부상</div>
+            <div class="trend-text">호텔+메디컬 복합, 메디컬 레지던스 등 K-의료관광 연계 자산 등장.</div>
+          </div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-icon">🏢</div>
+          <div>
+            <div class="trend-sector">오피스 / 권역 양극화</div>
+            <div class="trend-text">CBD 공실 8~10% 전망(신규공급 21만㎡), GBD는 1.7%로 최저.</div>
+          </div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-icon">💸</div>
+          <div>
+            <div class="trend-sector">자금조달 / 규제 강화 예고</div>
+            <div class="trend-text">정부 합동 점검. 리츠 공시·자금조달·AMC 감독 강화 방향.</div>
+          </div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-icon">🛍️</div>
+          <div>
+            <div class="trend-sector">거래시장 / 완만한 조정</div>
+            <div class="trend-text">2026 거래액 전년比 -10~15% 전망. 호텔 자산 거래는 상대적 활발.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT : 다음주 + GS 시사점 + 결론 -->
+    <div class="col-section">
+
+      <div class="section-title">💼 GS P&amp;L 신사업 관점</div>
+
+      <div class="next-week-box">
+        <div class="next-week-title">📅 다음 주(5월 4주차) 주목 포인트</div>
+        <div class="next-week-item">제이알글로벌리츠 회생절차 개시 결정 — 법원 인용 여부·관리인 선임 동향</div>
+        <div class="next-week-item">정부 리츠 제도 개선방안 윤곽 — 공시·자금조달·해외자산 규제 방향</div>
+        <div class="next-week-item">UH 서울 인사동 운영 초기 가동률 및 하층부 메디컬 입점 현황</div>
+        <div class="next-week-item">강남 호텔 '카푸치노' 등 호텔 매물 입찰 일정 — 호텔 거래가격 시그널</div>
+      </div>
+
+      <div class="gspnl-box">
+        <div class="gspnl-title">💡 GS P&amp;L 신사업 관점 5대 시사점</div>
+        <div class="gspnl-item"><strong>① '컨버전 디벨로핑'을 신사업 표준 옵션으로</strong> — 파고다타워 사례처럼 노후 오피스·리테일을 매입해 호텔·메디컬·시니어로 용도 전환. 신축 PF 대비 인허가·공기·자본 부담이 낮고, 파르나스 호텔 운영 역량과 직결되는 영역이다.</div>
+        <div class="gspnl-item"><strong>② '운영형 자산'에서 GS P&amp;L의 자리 찾기</strong> — UHC가 증명한 '운영 파트너' 포지션. 파르나스·나인트리 브랜드는 컨버전 자산의 호텔 오퍼레이터로 진입 가능. 자본(운용사)·운영(파르나스)·설계의 컨소시엄 모델을 검토할 시점.</div>
+        <div class="gspnl-item"><strong>③ '호텔+메디컬' 복합 = K-의료관광 기회</strong> — UHC–메디빌더 모델 주목. GS 계열 자원과 의료법인·MSO 제휴로 '메디컬 호텔/레지던스' 신상품 구상 가능. 도심·관광 거점 입지가 핵심 변수.</div>
+        <div class="gspnl-item"><strong>④ 글로벌 브랜드 결합 전략 재점검</strong> — '시리즈 바이 메리어트'처럼 자체 브랜드(파르나스)와 글로벌 체인 제휴를 병행. 신규·중급 자산은 글로벌 브랜드 플래그로 예약망·외국인 수요를 빠르게 확보하는 방안을 표준 검토안에 포함.</div>
+        <div class="gspnl-item"><strong>⑤ 리츠·펀드 활용 시 '구조 리스크' 선(先)점검</strong> — 제이알 사태의 교훈: 위험은 자산이 아니라 만기구조·환리스크·캐시트랩 약정에 있다. GS P&amp;L이 리츠/펀드 비히클을 쓸 때 <strong>자금조달 만기 분산·환노출 최소화·약정(covenant) 사전 시뮬레이션</strong>을 필수 절차로.</div>
+      </div>
+
+      <div class="concl-box">
+        <div class="concl-title">📌 이번 주 한 줄 요약</div>
+        <div class="concl-text">리츠 시장은 '<strong>자산</strong>'이 아니라 '<strong>구조</strong>'가 흔들렸고, 도심의 노후 빌딩은 '<strong>컨버전</strong>'에서 활로를 찾고 있다. GS P&amp;L의 기회는 바로 그 교차점 — <strong>'운영 역량 × 자산 전환'</strong> — 에 있다. 무너지는 곳에서 위험 관리의 원칙을, 되살아나는 곳에서 신사업의 모델을 동시에 읽어낼 때다.</div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="report-footer">
+    <span>자료: 국토교통부·CBRE 코리아·세빌스 코리아·쿠시먼앤웨이크필드·머니투데이·서울경제·서울인사이트프라퍼티(SPI) 등 &nbsp;|&nbsp; 본 보고서는 GS 피앤엘 신사업 검토 내부 참고 자료입니다. 투자 권유 목적이 아닙니다.</span>
+    <span class="footer-page">4 / 4</span>
+  </div>
+
+</div>
+</div>
+
+</body>
+</html>
